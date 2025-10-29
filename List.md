@@ -1,7 +1,7 @@
 List of GSI images based on Android 16 (Baklava), most of which have support for 64 bits (arm64):
 
 
-## LineageOS:
+## LineageOS
 * Version: 23
 * Security patches: October 2025
 * Last update: 20251027
@@ -9,7 +9,7 @@ List of GSI images based on Android 16 (Baklava), most of which have support for
 * Link: [Sourceforge](https://sourceforge.net/projects/misterztr-gsi/files/LineageOS/Android%2016/)
 
 
-## PixelOS:
+## PixelOS
 * Version: 16
 * Security patches: August 2025
 * Last update: 20250806
@@ -17,14 +17,14 @@ List of GSI images based on Android 16 (Baklava), most of which have support for
 * Link: [Github](https://github.com/mytja/treble_pixelos/releases)
 
 
-## Infinity X:
+## Infinity X
 * Version: 3.3
 * Security patches: October 2025
 * Last update: 20251026
 * Mantainer: Doze-off
 * Link: [Github](https://github.com/Doze-off/ProjectInfinity-X_gsi/releases)
 
-## Derpfest:
+## Derpfest
 * Version: 16
 * Security patches: October 2025
 * Last update: 20251012
