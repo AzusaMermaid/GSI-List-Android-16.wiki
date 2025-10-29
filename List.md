@@ -1,4 +1,4 @@
-List of GSI images based on Android 16 (Baklava), most of which have support for 64 bits (arm64):
+List of GSI images based on Android 16 (Baklava):
 
 
 ## LineageOS
