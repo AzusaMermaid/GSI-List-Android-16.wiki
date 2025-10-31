@@ -6,7 +6,7 @@ List of GSI roms based on Android 16 (Baklava):
 * Support: Active
 * Architecture: arm64
 * Security patches: October 2025
-* Last update: 20251027
+* Lastest update: 20251027
 * Mantainer: MisterZtr
 * Link: [Sourceforge](https://sourceforge.net/projects/misterztr-gsi/files/LineageOS/Android%2016/)
 
@@ -16,7 +16,7 @@ List of GSI roms based on Android 16 (Baklava):
 * Support: Discontinued
 * Architecture: arm64
 * Security patches: August 2025
-* Last update: 20250806
+* Lastest update: 20250806
 * Mantainer: Mytja
 * Link: [Github](https://github.com/mytja/treble_pixelos/releases)
 
@@ -26,7 +26,7 @@ List of GSI roms based on Android 16 (Baklava):
 * Support: Active
 * Architecture: arm64
 * Security patches: October 2025
-* Last update: 20251026
+* Lastest update: 20251026
 * Mantainer: Doze-off
 * Link: [Github](https://github.com/Doze-off/ProjectInfinity-X_gsi/releases)
 
@@ -35,7 +35,7 @@ List of GSI roms based on Android 16 (Baklava):
 * Support: Active
 * Architecture: arm64
 * Security patches: October 2025
-* Last update: 20251012
+* Lastest update: 20251031
 * Mantainer: Doze-off
 * Link: [Github](https://github.com/Doze-off/Derpfest_treble/releases)
 
@@ -44,7 +44,7 @@ List of GSI roms based on Android 16 (Baklava):
 * Support: Discontinued
 * Architecture: arm64
 * Security patches: September 2025
-* Last update: 20250929
+* Lastest update: 20250929
 * Mantainer: Doze-off
 * Link: [Github](https://github.com/Doze-off/voltage_a16_treble/releases/)
 
@@ -53,7 +53,7 @@ List of GSI roms based on Android 16 (Baklava):
 * Support: Active
 * Architecture: arm64
 * Security patches: October 2025
-* Last update: 20250928
+* Lastest update: 20250928
 * Mantainer: Doze-off
 * Link: [Github](https://github.com/Doze-off/axion_aosp/releases)
 
@@ -62,7 +62,7 @@ List of GSI roms based on Android 16 (Baklava):
 * Support: Discontinued
 * Architecture: a64, arm64
 * Security patches: July 2025
-* Last update: 20250802
+* Lastest update: 20250802
 * Mantainer: Doze-off
 * Link: [Github](https://github.com/Doze-off/crdroid_gsi_treble/releases)
 
@@ -71,6 +71,6 @@ List of GSI roms based on Android 16 (Baklava):
 * Support: Active
 * Architecture: arm64
 * Security patches: October 2025
-* Last update: 20251015
+* Lastest update: 20251015
 * Mantainer: Doze-off
 * Link: [Github](https://github.com/Doze-off/Lunaris-AOSP_gsi/releases)
